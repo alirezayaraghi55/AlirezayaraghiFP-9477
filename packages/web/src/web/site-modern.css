@@ -1,0 +1,957 @@
+/* One visual identity across the profile and all planning tools. */
+@font-face {
+  font-family: "Tools Inter";
+  src: url("/fonts/tools/inter-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tools Jakarta";
+  src: url("/fonts/tools/jakarta-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --background: #f0f9ff;
+  --foreground: #0b2545;
+  --muted: #52657c;
+  --sage: #e0f2fe;
+  --border: #dce8f5;
+  --primary: #2563eb;
+  --radius: 1rem;
+  --site-navy: #071a33;
+  --site-blue: #2563eb;
+  --site-sky: #7dd3fc;
+  --site-hero: linear-gradient(135deg, #071a33 0%, #0b2545 45%, #1e4e8c 100%);
+  font-family: "Tools Inter", sans-serif;
+  background: var(--background);
+  color: var(--foreground);
+}
+body {
+  font-family: "Tools Inter", sans-serif;
+}
+.site-header {
+  background: rgb(7 26 51 / 96%);
+  color: #fff;
+  border-bottom: 1px solid #ffffff1f;
+  backdrop-filter: blur(18px);
+}
+.site-header .nav-inner {
+  height: 84px;
+}
+.site-header .brand {
+  gap: 13px;
+}
+.site-header .monogram {
+  font-family: "Tools Jakarta", sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+.site-header .monogram span {
+  color: #7dd3fc;
+}
+.site-header .brand-name {
+  font-size: 13px;
+  letter-spacing: 1.1px;
+}
+.site-header .brand-name > span {
+  color: #b9cfe5;
+  font-size: 13px;
+}
+.site-header .nav-links {
+  font-size: 13px;
+  gap: 23px;
+  font-weight: 500;
+}
+.site-header .nav-links > a:not(.nav-contact) {
+  color: #d6e5f5;
+}
+.site-header .nav-links > a:not(.nav-contact):after {
+  background: #7dd3fc;
+  height: 2px;
+}
+.site-header .nav-links > a:hover,
+.site-header .nav-links > a.active {
+  color: #fff;
+}
+.site-header .nav-contact {
+  background: #2563eb;
+  border-color: #5688f7;
+  color: white;
+  border-radius: 100px;
+  padding: 13px 18px;
+}
+.site-header .nav-contact:hover {
+  background: #1d4ed8;
+  box-shadow: 0 5px 22px #2563eb45;
+}
+.site-header .menu-toggle {
+  color: #fff;
+  border-color: #ffffff33;
+  border-radius: 12px;
+}
+.site-header .menu-toggle:hover {
+  background: #ffffff14;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 4px;
+}
+.site-header :is(a, button):focus-visible,
+footer a:focus-visible {
+  outline-color: #7dd3fc;
+}
+.skip-link {
+  color: #0b2545;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px #071a3326;
+}
+.portfolio-page {
+  background: #f0f9ff;
+}
+.portfolio-page :is(h1, h2, h3) {
+  font-family: "Tools Jakarta", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+.portfolio-page :is(h1, h2) em {
+  font-style: normal;
+  font-weight: inherit;
+  color: #2563eb;
+}
+.portfolio-page .eyebrow {
+  color: #2563eb;
+  font-size: 13px;
+  letter-spacing: 1.7px;
+}
+.portfolio-page h2 {
+  font-size: clamp(36px, 3.6vw, 50px);
+  line-height: 1.18;
+}
+.portfolio-page h3 {
+  line-height: 1.4;
+}
+.portfolio-page .hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 84px max(56px, calc((100vw - 1240px) / 2)) 76px;
+  grid-template-columns: 1.12fr 1fr;
+  gap: 64px;
+  background: var(--site-hero);
+  color: #fff;
+}
+.portfolio-page .hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image:
+    linear-gradient(#ffffff08 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff08 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(black, transparent);
+}
+.portfolio-page .hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 800px;
+  height: 800px;
+  top: -260px;
+  right: -140px;
+  background: radial-gradient(circle, #38bdf833, transparent 65%);
+  pointer-events: none;
+}
+.portfolio-page .hero h1 {
+  font-size: clamp(52px, 5.1vw, 74px);
+  font-weight: 800;
+  line-height: 1.09;
+  letter-spacing: -0.045em;
+  margin-bottom: 28px;
+}
+.portfolio-page .hero h1 em {
+  color: #7dd3fc;
+}
+.portfolio-page .hero .eyebrow {
+  color: #b6ddfc;
+  font-size: 13px;
+}
+.portfolio-page .small-dot {
+  background: #7dd3fc;
+  box-shadow: 0 0 0 5px #7dd3fc1a;
+}
+.portfolio-page .hero-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+.portfolio-page .hero-name span {
+  color: #7dd3fc;
+}
+.portfolio-page .hero-tagline {
+  color: #c7d9ec;
+  font-size: 15px;
+  line-height: 1.85;
+  max-width: 470px;
+}
+.portfolio-page .hero-location {
+  color: #c2d6ea;
+  font-size: 13px;
+}
+.portfolio-page .hero-location svg {
+  color: #7dd3fc;
+}
+.portfolio-page .button {
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  min-height: 50px;
+  gap: 23px;
+  padding: 15px 24px;
+}
+.portfolio-page .primary {
+  background: #2563eb;
+  box-shadow: 0 8px 24px #2563eb26;
+}
+.portfolio-page .primary:hover {
+  background: #1d4ed8;
+}
+.portfolio-page .text-link {
+  font-size: 13px;
+  font-weight: 500;
+}
+.portfolio-page .hero-visual {
+  padding: 0 0 36px;
+  max-width: 492px;
+}
+.portfolio-page .portrait-frame {
+  border-radius: 140px 26px 26px 26px;
+  border: 1px solid #7dd3fc45;
+  background: radial-gradient(ellipse at 50% 25%, #3282c4, #153e6c 65%, #0b2545);
+  box-shadow:
+    0 30px 70px #020c1c55,
+    inset 0 1px #ffffff20;
+  aspect-ratio: 0.96;
+}
+.portfolio-page .portrait-lines {
+  border-color: #b7e5ff3d;
+  width: 350px;
+  height: 350px;
+  top: 37px;
+  left: 54px;
+}
+.portfolio-page .portrait-lines:after {
+  border-color: #b7e5ff2e;
+  inset: 28px;
+}
+.portfolio-page .portrait-label {
+  color: #e0f2fe;
+  font-weight: 500;
+}
+.portfolio-page .portrait-caption {
+  background: linear-gradient(transparent, #071a33f2);
+  padding: 65px 30px 26px;
+}
+.portfolio-page .portrait-caption > span {
+  font-family: "Tools Jakarta", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 28px;
+}
+.portfolio-page .portrait-caption p {
+  color: #d5e6f8;
+  font-size: 13px;
+}
+.portfolio-page .credential-float {
+  bottom: 145px;
+  left: -27px;
+  background: #fff;
+  color: #0b2545;
+  padding: 17px 21px;
+  border-color: #dce8f5;
+  border-radius: 16px;
+  box-shadow: 0 16px 40px #071a3340;
+}
+.portfolio-page .credential-icon {
+  background: #e0f2fe;
+  color: #2563eb;
+  border-radius: 12px;
+}
+.portfolio-page .credential-float strong {
+  font-family: "Tools Jakarta", sans-serif;
+  font-weight: 800;
+}
+.portfolio-page .credential-float div > span {
+  color: #52657c;
+  font-size: 13px;
+}
+.portfolio-page .visual-note {
+  left: 0;
+  color: #b6d7f1;
+}
+.portfolio-page .credentials-strip {
+  background: #fff;
+  border-color: #dce8f5;
+}
+.portfolio-page .credential-grid {
+  padding-block: 31px;
+}
+.portfolio-page .credential-grid > div {
+  border-color: #dce8f5;
+}
+.portfolio-page .credential-grid div > span {
+  color: #52657c;
+  font-size: 13px;
+}
+.portfolio-page .credential-grid strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+.portfolio-page .credential-grid small {
+  color: #52657c;
+  font-size: 13px;
+}
+.portfolio-page .credential-grid i {
+  color: #2563eb;
+}
+.portfolio-page .section {
+  padding-block: 104px;
+}
+.portfolio-page .about-section {
+  gap: 80px;
+  grid-template-columns: 1fr 1.15fr;
+}
+.portfolio-page .about-copy {
+  padding-top: 28px;
+}
+.portfolio-page .large-copy {
+  font-size: 22px;
+  line-height: 1.65;
+  font-weight: 500;
+}
+.portfolio-page .about-copy > p:not(.large-copy) {
+  font-size: 14px;
+  line-height: 1.9;
+}
+.portfolio-page .about-note {
+  color: #1e4e8c;
+  padding: 18px;
+  border: 1px solid #cce1f5;
+  border-radius: 16px;
+  background: #e8f4ff;
+  width: fit-content;
+}
+.portfolio-page .about-note p {
+  font-size: 13px;
+}
+.portfolio-page .about-meta span {
+  font-size: 13px;
+  color: #52657c;
+}
+.portfolio-page .about-meta svg {
+  color: #2563eb;
+}
+.portfolio-page :is(.experience-section, .highlights-section) {
+  background: var(--site-hero);
+  border-color: #ffffff1a;
+  color: #fff;
+}
+.portfolio-page :is(.experience-section, .highlights-section) h2 em {
+  color: #7dd3fc;
+}
+.portfolio-page :is(.experience-section, .highlights-section) .eyebrow {
+  color: #a5d8fb;
+}
+.portfolio-page .section-heading > p {
+  font-size: 14px;
+  line-height: 1.85;
+  max-width: 335px;
+}
+.portfolio-page :is(.experience-section, .highlights-section) .section-heading > p {
+  color: #c1d6eb;
+}
+.portfolio-page .timeline {
+  display: grid;
+  gap: 12px;
+}
+.portfolio-page .timeline-item {
+  padding: 28px 30px;
+  grid-template-columns: 235px 1fr;
+  gap: 42px;
+  border: 1px solid #ffffff1c;
+  border-radius: 18px;
+  background: #ffffff05;
+}
+.portfolio-page .timeline-item:first-child {
+  background: #ffffff0a;
+  border-color: #7dd3fc45;
+}
+.portfolio-page .timeline-date {
+  font-size: 13px;
+  color: #d2e5f7;
+}
+.portfolio-page .timeline-date small {
+  background: #7dd3fc14;
+  border-color: #7dd3fc3d;
+  color: #c5e9ff;
+  font-size: 13px;
+  border-radius: 100px;
+  padding: 4px 9px;
+}
+.portfolio-page .timeline-index {
+  font-family: "Tools Jakarta", sans-serif;
+  color: #7dd3fc;
+  font-weight: 700;
+  font-size: 18px;
+  right: 0;
+}
+.portfolio-page .timeline-detail {
+  border-color: #7dd3fc33;
+  padding-left: 28px;
+}
+.portfolio-page .timeline-detail:before {
+  background: #7dd3fc;
+  box-shadow: 0 0 0 5px #13315c;
+}
+.portfolio-page .timeline h3 {
+  font-size: 19px;
+}
+.portfolio-page .company {
+  font-size: 13px;
+  color: #bed5ed;
+}
+.portfolio-page .company span {
+  color: #7dd3fc;
+}
+.portfolio-page .timeline-detail li {
+  color: #c1d4e7;
+  font-size: 13px;
+  line-height: 1.85;
+}
+.portfolio-page .timeline-detail li:before {
+  color: #7dd3fc;
+}
+.portfolio-page .source-note {
+  color: #52657c;
+  font-size: 13px;
+}
+.portfolio-page .experience-section .source-note {
+  color: #b4cce3;
+}
+.portfolio-page .skills-grid {
+  gap: 20px;
+  border: 0;
+}
+.portfolio-page .skill-group {
+  padding: 30px;
+  border: 1px solid #dce8f5;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 32px -10px #071a3317;
+}
+.portfolio-page .skill-group + .skill-group {
+  border: 1px solid #dce8f5;
+}
+.portfolio-page .skill-top > svg {
+  color: #2563eb;
+  width: 50px;
+  height: 50px;
+  padding: 12px;
+  background: #e0f2fe;
+  border-radius: 14px;
+}
+.portfolio-page .skill-top > span {
+  color: #52657c;
+  font-weight: 600;
+  font-size: 13px;
+}
+.portfolio-page .skill-group h3 {
+  font-size: 19px;
+}
+.portfolio-page .skill-group p {
+  font-size: 13px;
+}
+.portfolio-page .skill-group li {
+  font-size: 13px;
+  line-height: 2.3;
+}
+.portfolio-page .tiny-dot {
+  background: #2563eb;
+  width: 5px;
+  height: 5px;
+}
+.portfolio-page .highlights-grid {
+  gap: 24px;
+}
+.portfolio-page .highlight {
+  border-color: #ffffff24;
+  border-radius: 20px;
+  background: #ffffff07;
+  padding: 34px;
+}
+.portfolio-page .highlight h3 {
+  font-family: "Tools Jakarta", sans-serif;
+  font-weight: 700;
+  font-size: 29px;
+  line-height: 1.3;
+}
+.portfolio-page .highlight p {
+  color: #c7daee;
+  font-size: 13px;
+  max-width: 400px;
+  line-height: 1.85;
+}
+.portfolio-page .highlight.feature {
+  background: linear-gradient(145deg, #1b4a82, #12315b);
+  border-color: #7dd3fc40;
+  padding: 40px;
+}
+.portfolio-page .highlight.feature h3 {
+  font-size: 35px;
+}
+.portfolio-page .highlight-symbol {
+  color: #7dd3fc;
+}
+.portfolio-page .highlight-footer {
+  border-color: #ffffff2b;
+  color: #d4e9fa;
+  font-size: 13px;
+}
+.portfolio-page .placeholder {
+  border-style: dashed;
+  background: transparent;
+}
+.portfolio-page .placeholder-label {
+  background: #7dd3fc12;
+  color: #c6e7ff;
+  border-radius: 7px;
+  padding: 6px 9px;
+}
+.portfolio-page .placeholder h3 {
+  font-size: 27px;
+}
+.portfolio-page .contact-section {
+  gap: 65px;
+}
+.portfolio-page .contact-intro {
+  font-size: 14px;
+}
+.portfolio-page .email-link {
+  font-size: 16px;
+  font-weight: 500;
+  border-color: #99c8f4;
+  overflow-wrap: anywhere;
+}
+.portfolio-page .social-links {
+  gap: 24px;
+}
+.portfolio-page .social-links > :is(a, span) {
+  font-size: 13px;
+}
+.portfolio-page .social-links small {
+  font-size: 13px;
+}
+.portfolio-page .social-links a:hover,
+.portfolio-page .email-link:hover {
+  color: #2563eb;
+}
+.portfolio-page .contact-form {
+  border-color: #dce8f5;
+  border-radius: 22px;
+  background: #fff;
+  padding: 34px;
+  box-shadow: 0 16px 40px -12px #071a3326;
+}
+.portfolio-page .contact-form h3 {
+  font-size: 19px;
+}
+.portfolio-page .contact-form > p {
+  font-size: 13px;
+}
+.portfolio-page .contact-form label {
+  font-size: 13px;
+  font-weight: 600;
+}
+.portfolio-page .contact-form input,
+.portfolio-page .contact-form textarea {
+  font-size: 14px;
+  padding: 13px 14px;
+  border-color: #dce8f5;
+  border-radius: 10px;
+  background: #f4f9ff;
+  color: #0b2545;
+  font-weight: 400;
+}
+.portfolio-page .contact-form :is(input, textarea):focus {
+  background: #fff;
+}
+.portfolio-page .contact-form :is(input, textarea)::placeholder {
+  color: #62748b;
+}
+.portfolio-page .contact-form .privacy-note {
+  font-size: 13px;
+}
+.portfolio-page .contact-form .form-feedback {
+  color: #1e4e8c;
+  font-size: 13px;
+}
+footer {
+  background: #071a33;
+  border-color: #ffffff1f;
+  color: #fff;
+  padding-block: 40px;
+}
+footer .footer-brand {
+  font-family: "Tools Jakarta", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+}
+footer .footer-brand span {
+  font-family: "Tools Inter", sans-serif;
+  color: #bed2e6;
+  font-size: 13px;
+  font-weight: 400;
+}
+footer .footer-inner p {
+  color: #bed2e6;
+  font-size: 13px;
+}
+footer .back-top {
+  color: #d5e7f8;
+  font-size: 13px;
+}
+footer .back-top svg {
+  color: #7dd3fc;
+}
+@media (max-width: 1100px) {
+  .site-header .nav-links {
+    gap: 15px;
+    font-size: 13px;
+  }
+  .site-header .brand {
+    gap: 10px;
+  }
+  .site-header .brand-name {
+    font-size: 13px;
+  }
+  .portfolio-page .hero {
+    padding-inline: 32px;
+    gap: 36px;
+  }
+  .portfolio-page .hero h1 {
+    font-size: 56px;
+  }
+  .portfolio-page .hero-tagline {
+    font-size: 14px;
+  }
+  .portfolio-page .about-section {
+    gap: 45px;
+  }
+  .portfolio-page .skill-group {
+    padding: 24px;
+  }
+  .portfolio-page .contact-section {
+    gap: 38px;
+  }
+  .portfolio-page .timeline-item {
+    grid-template-columns: 200px 1fr;
+    gap: 30px;
+  }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  .portfolio-page .hero h1 {
+    font-size: 46px;
+  }
+  .portfolio-page .hero .eyebrow {
+    font-size: 13px;
+  }
+  .portfolio-page .credential-float {
+    left: -15px;
+    padding: 12px;
+  }
+  .portfolio-page .skills-grid {
+    gap: 12px;
+  }
+  .portfolio-page .skill-group {
+    padding: 20px;
+  }
+  .portfolio-page .skill-group h3 {
+    font-size: 16px;
+  }
+  .portfolio-page .skill-group li {
+    font-size: 13px;
+  }
+  .portfolio-page .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+@media (max-width: 949px) {
+  .site-header .nav-inner {
+    height: 72px;
+  }
+  .site-header .brand-name {
+    font-size: 13px;
+  }
+  .site-header .monogram {
+    font-size: 31px;
+  }
+  .site-header .nav-links {
+    top: 72px;
+    background: #0b2545;
+    border-color: #ffffff29;
+    padding: 20px;
+    box-shadow: 0 16px 30px #071a3340;
+    max-height: calc(100dvh - 72px);
+    overflow-y: auto;
+  }
+  .site-header .nav-links > a {
+    font-size: 14px;
+  }
+  .site-header .nav-links > a:not(.nav-contact) {
+    padding: 13px 8px;
+  }
+}
+@media (max-width: 760px) {
+  .portfolio-page .hero {
+    grid-template-columns: 1fr;
+    padding: 48px 20px 40px;
+    gap: 40px;
+  }
+  .portfolio-page .hero h1 {
+    font-size: clamp(43px, 11.5vw, 62px);
+    letter-spacing: -0.045em;
+    line-height: 1.12;
+  }
+  .portfolio-page .hero .eyebrow {
+    font-size: 13px;
+    line-height: 1.85;
+    letter-spacing: 1.2px;
+    max-width: 300px;
+  }
+  .portfolio-page .hero-name {
+    font-size: 13px;
+  }
+  .portfolio-page .hero-name span {
+    margin-inline: 5px;
+  }
+  .portfolio-page .hero-tagline {
+    font-size: 14px;
+    margin-bottom: 23px;
+  }
+  .portfolio-page .hero-actions {
+    gap: 24px;
+  }
+  .portfolio-page .hero-location {
+    font-size: 13px;
+    line-height: 1.8;
+    align-items: flex-start;
+  }
+  .portfolio-page .hero-location svg {
+    margin-top: 2px;
+  }
+  .portfolio-page .hero-visual {
+    max-width: 420px;
+    padding: 0 0 30px;
+    margin-top: 0;
+  }
+  .portfolio-page .portrait-frame {
+    border-radius: 100px 22px 22px 22px;
+    aspect-ratio: 1;
+  }
+  .portfolio-page .portrait-lines {
+    width: 260px;
+    height: 260px;
+    top: 25px;
+    left: 33px;
+  }
+  .portfolio-page .portrait-caption {
+    padding: 55px 22px 20px;
+  }
+  .portfolio-page .portrait-caption > span {
+    font-size: 25px;
+  }
+  .portfolio-page .portrait-caption p {
+    font-size: 13px;
+  }
+  .portfolio-page .credential-float {
+    bottom: 126px;
+    left: 12px;
+    padding: 12px 14px;
+    border-radius: 13px;
+  }
+  .portfolio-page .credential-float strong {
+    font-size: 13px;
+  }
+  .portfolio-page .credential-float div > span {
+    font-size: 13px;
+  }
+  .portfolio-page .visual-note {
+    font-size: 13px;
+  }
+  .portfolio-page .credential-grid {
+    padding-block: 27px;
+    gap: 24px 16px;
+  }
+  .portfolio-page .credential-grid strong {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+  .portfolio-page .credential-grid div > span {
+    font-size: 13px;
+    letter-spacing: 1px;
+    line-height: 1.7;
+  }
+  .portfolio-page .credential-grid small {
+    font-size: 13px;
+  }
+  .portfolio-page .credential-grid > div {
+    padding-left: 14px;
+  }
+  .portfolio-page .credential-grid > div:nth-child(odd) {
+    border: 0;
+    padding-left: 0;
+  }
+  .portfolio-page .section {
+    padding-block: 65px;
+  }
+  .portfolio-page h2 {
+    font-size: 35px;
+    letter-spacing: -0.035em;
+  }
+  .portfolio-page .about-section {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .portfolio-page .about-note {
+    display: flex;
+    margin-top: 24px;
+  }
+  .portfolio-page .about-copy {
+    padding-top: 0;
+  }
+  .portfolio-page .large-copy {
+    font-size: 20px;
+  }
+  .portfolio-page .about-copy > p:not(.large-copy) {
+    font-size: 13px;
+  }
+  .portfolio-page .about-meta {
+    gap: 15px;
+  }
+  .portfolio-page .section-heading > p {
+    font-size: 13px;
+  }
+  .portfolio-page .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 24px 20px;
+  }
+  .portfolio-page .timeline-date {
+    font-size: 13px;
+    padding-right: 20px;
+  }
+  .portfolio-page .timeline-date small {
+    font-size: 13px;
+  }
+  .portfolio-page .timeline-index {
+    font-size: 16px;
+  }
+  .portfolio-page .timeline-detail {
+    padding-left: 18px;
+  }
+  .portfolio-page .timeline h3 {
+    font-size: 17px;
+  }
+  .portfolio-page .company {
+    font-size: 13px;
+  }
+  .portfolio-page .timeline-detail li {
+    font-size: 13px;
+  }
+  .portfolio-page .source-note {
+    font-size: 13px;
+  }
+  .portfolio-page .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .portfolio-page .skill-group {
+    padding: 27px;
+  }
+  .portfolio-page .skill-group li {
+    font-size: 13px;
+  }
+  .portfolio-page .skill-group ul {
+    gap: 4px 15px;
+  }
+  .portfolio-page .highlight,
+  .portfolio-page .highlight.feature {
+    padding: 27px;
+  }
+  .portfolio-page .highlight h3 {
+    font-size: 27px;
+  }
+  .portfolio-page .highlight.feature h3 {
+    font-size: 30px;
+  }
+  .portfolio-page .highlight p {
+    font-size: 13px;
+  }
+  .portfolio-page .contact-section {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .portfolio-page .contact-intro {
+    font-size: 13px;
+  }
+  .portfolio-page .email-link {
+    font-size: 14px;
+    gap: 8px;
+  }
+  .portfolio-page .contact-form {
+    padding: 24px;
+  }
+  .portfolio-page .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .portfolio-page .contact-form h3 {
+    font-size: 18px;
+  }
+  .portfolio-page .contact-form input,
+  .portfolio-page .contact-form textarea {
+    font-size: 16px;
+  }
+  footer {
+    padding-block: 32px;
+  }
+  footer .footer-brand {
+    font-size: 18px;
+  }
+  footer .footer-brand span {
+    font-size: 13px;
+  }
+  footer .footer-inner p {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-page .entrance {
+    animation: none;
+  }
+  .portfolio-page .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
